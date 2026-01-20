@@ -1,0 +1,17 @@
+<script>
+    // PRUEBA RÁPIDA
+    const API_URL = "https://sheetdb.io/api/v1/lsy9qnnkr1emc";
+    
+    // Esto intentará traer TODO lo que hay en el Excel sin buscar
+    fetch(API_URL)
+      .then(res => res.json())
+      .then(data => {
+          console.log("¿Conectado?", data);
+          alert("¡CONECTADO! Se encontraron " + data.length + " materias.");
+      })
+      .catch(err => {
+          alert("ERROR DE CONEXIÓN: Mira la consola (F12)");
+          console.error(err);
+      });
+</script>
+
